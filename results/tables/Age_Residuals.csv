@@ -1,0 +1,7 @@
+Age_Days,Observation_Count,Mean_Residual,Residual_SD,Mean_Absolute_Residual,Minimum_Residual,Maximum_Residual,Bias_Direction
+3,30,0.000,1.938,1.491,-3.000,3.500,approximately neutral
+7,30,0.000,1.986,1.610,-3.100,3.400,approximately neutral
+14,30,0.000,1.799,1.584,-2.800,3.300,approximately neutral
+28,30,0.000,2.457,2.004,-3.300,4.400,approximately neutral
+56,30,0.000,2.967,2.430,-5.200,4.800,approximately neutral
+90,30,0.000,3.389,2.697,-6.414,5.022,approximately neutral
