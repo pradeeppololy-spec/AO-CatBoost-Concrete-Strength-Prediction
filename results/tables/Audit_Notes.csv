@@ -1,0 +1,18 @@
+Audit_Item,Result_or_Qualification
+Original source document,MAIN DATA.docx
+Source tables used,"Tables 3–8; ages 3, 7, 14, 28, 56 and 90 days"
+Source specimen measurements,180
+Prediction records,180
+All actual strengths matched source,True
+Unique observation keys,180
+Duplicate observation keys,0
+Repeated strength values retained,Yes; specimens are distinguished by Specimen ID
+Residual definition,Actual_CS_MPa - Mean_Predicted_CS_MPa
+Specimen-level bias test,Exploratory only; within-mix specimen dependence limits independent-sample inference
+Mix-level bias test,"Exploratory only; outer-fold training sets overlap, so cross-fold residual dependence remains"
+Validation scope,Nested leave-one-mix-out cross-validation; not external validation
+Independent formulations,10
+Specimen measurements,180
+Predictors,"Age_Days, PET_pct, RHA_pct"
+AO random seeds,"11, 22, 33, 44, 55"
+AO population / iterations,8 / 10
